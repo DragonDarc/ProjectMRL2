@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Japanese Dream</title>
+  <meta name="description" content="Personal portfolio website with Japanese sakura animation theme showcasing skills and projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&family=Sawarabi+Mincho&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sakura Canvas Background -->
+  <canvas id="sakura-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="kanji">桜</span>
+      <span class="nav-name">Portfolio</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" id="nav-home">ホーム</a></li>
+      <li><a href="#about" class="nav-link" id="nav-about">について</a></li>
+      <li><a href="#skills" class="nav-link" id="nav-skills">スキル</a></li>
+      <li><a href="#projects" class="nav-link" id="nav-projects">作品</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">連絡</a></li>
+    </ul>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home" class="mobile-link" id="mob-home">ホーム</a>
+    <a href="#about" class="mobile-link" id="mob-about">について</a>
+    <a href="#skills" class="mobile-link" id="mob-skills">スキル</a>
+    <a href="#projects" class="mobile-link" id="mob-projects">作品</a>
+    <a href="#contact" class="mobile-link" id="mob-contact">連絡</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Available for Work</span>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">こんにちは、私は</p>
+        <h1 class="hero-name" id="typed-name">Mr.Jimmy</h1>
+        <div class="hero-role">
+          <span class="role-prefix">—</span>
+          <span id="typed-role" class="role-text"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+      </div>
+      <p class="hero-description">
+        นักพัฒนาที่หลงใหลในการสร้างสรรค์สิ่งสวยงาม ด้วยโค้ดและการออกแบบ<br/>
+        <span class="jp-quote">「美しいものを作ることへの情熱」</span>
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary" id="btn-view-work">作品を見る</a>
+        <a href="#contact" class="btn-secondary" id="btn-contact">連絡する</a>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-indicator">
+          <div class="scroll-dot"></div>
+        </div>
+        <span>Scroll</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="torii-gate">
+        <div class="torii-top"></div>
+        <div class="torii-mid"></div>
+        <div class="torii-left"></div>
+        <div class="torii-right"></div>
+        <div class="torii-glow"></div>
+      </div>
+      <div class="floating-cards">
+        <div class="float-card card-1">
+          <span class="card-icon">⛩️</span>
+          <span>Japanese Style</span>
+        </div>
+        <div class="float-card card-2">
+          <span class="card-icon">🌸</span>
+          <span>Creative Dev</span>
+        </div>
+        <div class="float-card card-3">
+          <span class="card-icon">✨</span>
+          <span>UI/UX Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="section-header">
+      <span class="section-jp">について</span>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-image-wrapper">
+        <div class="about-image-frame">
+          <div class="about-avatar">
+            <div class="avatar-inner">
+              <span class="avatar-kanji">私</span>
+            </div>
+          </div>
+          <div class="about-image-deco">
+            <div class="deco-circle c1"></div>
+            <div class="deco-circle c2"></div>
+            <div class="deco-petal p1">🌸</div>
+            <div class="deco-petal p2">🌸</div>
+            <div class="deco-petal p3">🌸</div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-box">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Dedication</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3 class="about-subtitle">นักพัฒนาที่รักความสวยงาม</h3>
+        <p>สวัสดีครับ! ผมคือ <strong>Your Name</strong> นักพัฒนา Full-Stack ที่หลงใหลในการออกแบบ UI/UX และสร้างประสบการณ์ดิจิทัลที่น่าประทับใจ</p>
+        <p>ผมได้รับแรงบันดาลใจจากวัฒนธรรมญี่ปุ่น ทั้งในด้านความละเอียดอ่อน ความสมบูรณ์แบบ และการผสมผสานความงามเข้ากับฟังก์ชันการใช้งาน</p>
+        <p class="jp-text">「完璧を目指して、美しいものを作る」</p>
+        <div class="about-info-grid">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Bangkok, Thailand</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🎓</span>
+            <div>
+              <span class="info-label">Education</span>
+              <span class="info-value">Computer Science</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">💼</span>
+            <div>
+              <span class="info-label">Status</span>
+              <span class="info-value">Open to Work</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🌸</span>
+            <div>
+              <span class="info-label">Hobby</span>
+              <span class="info-value">Anime & Design</span>
+            </div>
+          </div>
+        </div>
+        <a href="https://www.google.com/" class="btn-primary" id="btn-download-cv">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="section-header">
+      <span class="section-jp">スキル</span>
+      <h2 class="section-title">My Skills</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-tabs">
+      <button class="skills-tab active" id="tab-radar" data-tab="radar">🕸️ Radar Chart</button>
+      <button class="skills-tab" id="tab-bars" data-tab="bars">📊 Progress Bars</button>
+      <button class="skills-tab" id="tab-categories" data-tab="categories">🗂️ Categories</button>
+    </div>
+
+    <!-- Radar Chart View -->
+    <div class="skills-view active" id="view-radar">
+      <div class="radar-container">
+        <canvas id="radar-chart" width="500" height="500"></canvas>
+        <div class="radar-legend">
+          <h4>スキルレーダー</h4>
+          <p>Skill Radar Chart</p>
+          <div class="legend-items" id="radar-legend-items"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Progress Bars View -->
+    <div class="skills-view" id="view-bars">
+      <div class="skills-bars-grid">
+        <div class="skills-category-col">
+          <h3 class="skills-cat-title">🎨 Frontend</h3>
+          <div class="skill-bar-item" data-skill="HTML/CSS" data-level="95">
+            <div class="skill-bar-header">
+              <span class="skill-name">HTML / CSS</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="JavaScript" data-level="88">
+            <div class="skill-bar-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="React" data-level="82">
+            <div class="skill-bar-header">
+              <span class="skill-name">React</span>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 82%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="Vue.js" data-level="70">
+            <div class="skill-bar-header">
+              <span class="skill-name">Vue.js</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 70%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category-col">
+          <h3 class="skills-cat-title">⚙️ Backend</h3>
+          <div class="skill-bar-item" data-skill="Node.js" data-level="80">
+            <div class="skill-bar-header">
+              <span class="skill-name">Node.js</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 80%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="Python" data-level="75">
+            <div class="skill-bar-header">
+              <span class="skill-name">Python</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 75%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="MySQL" data-level="78">
+            <div class="skill-bar-header">
+              <span class="skill-name">MySQL</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 78%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="MongoDB" data-level="65">
+            <div class="skill-bar-header">
+              <span class="skill-name">MongoDB</span>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 65%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category-col">
+          <h3 class="skills-cat-title">🛠️ Tools & Design</h3>
+          <div class="skill-bar-item" data-skill="Figma" data-level="85">
+            <div class="skill-bar-header">
+              <span class="skill-name">Figma</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="Git" data-level="88">
+            <div class="skill-bar-header">
+              <span class="skill-name">Git / GitHub</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="Docker" data-level="60">
+            <div class="skill-bar-header">
+              <span class="skill-name">Docker</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 60%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item" data-skill="UI/UX" data-level="90">
+            <div class="skill-bar-header">
+              <span class="skill-name">UI/UX Design</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" style="--target: 90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categories View -->
+    <div class="skills-view" id="view-categories">
+      <div class="skills-hex-grid">
+        <div class="hex-item" id="hex-html">
+          <div class="hex-inner">
+            <span class="hex-icon">🌐</span>
+            <span class="hex-label">HTML/CSS</span>
+            <span class="hex-level">Expert</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-js">
+          <div class="hex-inner">
+            <span class="hex-icon">⚡</span>
+            <span class="hex-label">JavaScript</span>
+            <span class="hex-level">Advanced</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-react">
+          <div class="hex-inner">
+            <span class="hex-icon">⚛️</span>
+            <span class="hex-label">React</span>
+            <span class="hex-level">Advanced</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-python">
+          <div class="hex-inner">
+            <span class="hex-icon">🐍</span>
+            <span class="hex-label">Python</span>
+            <span class="hex-level">Intermediate</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-node">
+          <div class="hex-inner">
+            <span class="hex-icon">🟢</span>
+            <span class="hex-label">Node.js</span>
+            <span class="hex-level">Advanced</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-figma">
+          <div class="hex-inner">
+            <span class="hex-icon">🎨</span>
+            <span class="hex-label">Figma</span>
+            <span class="hex-level">Advanced</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-git">
+          <div class="hex-inner">
+            <span class="hex-icon">🐙</span>
+            <span class="hex-label">Git</span>
+            <span class="hex-level">Advanced</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-db">
+          <div class="hex-inner">
+            <span class="hex-icon">🗄️</span>
+            <span class="hex-label">Database</span>
+            <span class="hex-level">Intermediate</span>
+          </div>
+        </div>
+        <div class="hex-item" id="hex-docker">
+          <div class="hex-inner">
+            <span class="hex-icon">🐳</span>
+            <span class="hex-label">Docker</span>
+            <span class="hex-level">Beginner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="section-header">
+      <span class="section-jp">作品</span>
+      <h2 class="section-title">My Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card" id="proj-1">
+        <div class="project-card-inner">
+          <div class="project-image">
+            <div class="project-img-placeholder p1">
+              <span class="proj-emoji">🌸</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-1-demo">Demo</a>
+              <a href="#" class="proj-link" id="proj-1-code">Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">ระบบ e-commerce ครบวงจร มี payment gateway และ admin dashboard</p>
+          </div>
+        </div>
+      </div>
+      <div class="project-card featured" id="proj-2">
+        <div class="project-card-inner">
+          <div class="project-badge">⭐ Featured</div>
+          <div class="project-image">
+            <div class="project-img-placeholder p2">
+              <span class="proj-emoji">⛩️</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-2-demo">Demo</a>
+              <a href="#" class="proj-link" id="proj-2-code">Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">Python</span>
+              <span class="tag">AI/ML</span>
+            </div>
+            <h3 class="project-title">AI Recommendation System</h3>
+            <p class="project-desc">ระบบแนะนำสินค้าด้วย Machine Learning ใช้ Collaborative Filtering</p>
+          </div>
+        </div>
+      </div>
+      <div class="project-card" id="proj-3">
+        <div class="project-card-inner">
+          <div class="project-image">
+            <div class="project-img-placeholder p3">
+              <span class="proj-emoji">🌙</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-3-demo">Demo</a>
+              <a href="#" class="proj-link" id="proj-3-code">Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Prisma</span>
+            </div>
+            <h3 class="project-title">Social Media Dashboard</h3>
+            <p class="project-desc">แดชบอร์ดวิเคราะห์ Social Media พร้อม real-time analytics</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="section-header">
+      <span class="section-jp">連絡</span>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>「お気軽にどうぞ」</h3>
+        <p>ยินดีรับงาน freelance และโปรเจกต์ใหม่ๆ เสมอ ติดต่อมาได้เลยครับ!</p>
+        <div class="contact-links">
+          <a href="mailto:your@email.com" class="contact-link" id="contact-email">
+            <span class="contact-icon">📧</span>
+            <div>
+              <span class="cl-label">Email</span>
+              <span class="cl-value">your@email.com</span>
+            </div>
+          </a>
+          <a href="#" class="contact-link" id="contact-github">
+            <span class="contact-icon">🐙</span>
+            <div>
+              <span class="cl-label">GitHub</span>
+              <span class="cl-value">github.com/yourname</span>
+            </div>
+          </a>
+          <a href="#" class="contact-link" id="contact-linkedin">
+            <span class="contact-icon">💼</span>
+            <div>
+              <span class="cl-label">LinkedIn</span>
+              <span class="cl-value">linkedin.com/in/yourname</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-group">
+          <label for="form-name">ชื่อ / Name</label>
+          <input type="text" id="form-name" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <label for="form-email">อีเมล / Email</label>
+          <input type="email" id="form-email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="form-subject">หัวข้อ / Subject</label>
+          <input type="text" id="form-subject" name="subject" placeholder="Project Inquiry" />
+        </div>
+        <div class="form-group">
+          <label for="form-message">ข้อความ / Message</label>
+          <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full" id="btn-send">送信する (Send)</button>
+        <div class="form-success" id="form-success">🌸 ส่งสำเร็จแล้ว ขอบคุณครับ!</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="kanji">桜</span>
+        <span>Portfolio</span>
+      </div>
+      <p class="footer-quote">「美しいものを作ることへの情熱」<br/><em>Passion for creating beautiful things</em></p>
+      <div class="footer-links">
+        <a href="#home" id="footer-home">Home</a>
+        <a href="#about" id="footer-about">About</a>
+        <a href="#skills" id="footer-skills">Skills</a>
+        <a href="#projects" id="footer-projects">Projects</a>
+        <a href="#contact" id="footer-contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2025 Your Name. Made with 🌸 & ❤️</p>
+    </div>
+  </footer>
+
+  <script src="sakura.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
